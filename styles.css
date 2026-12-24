@@ -760,3 +760,4 @@ html[dir=rtl] .hero-tab-progress{transform-origin:right}
   .mobile-nav:not([hidden]) a{animation:none}
   .hero-tab-progress{display:none}
 }
+.account-narrow{max-width:520px}.account-card .text-link[data-account-tab]{margin-top:16px}.account-card .field small{font-weight:400;opacity:.75}
