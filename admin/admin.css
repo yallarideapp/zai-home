@@ -221,3 +221,25 @@ code{font-size:12px;background:var(--ink);padding:2px 6px;border-radius:6px}
 .btn.primary,.badge,.chip[aria-pressed=true],.s-new,.dc-visible,.side-nav button[aria-current=true]{color:#fff7ef}
 .flash{background:#262019;color:#fff7ef}
 .thumb img,.photo img,.pick-img img,.banner-preview img{object-fit:cover;padding:0}
+
+/* alerts and email: the app, its devices, Resend */
+.reach{display:grid;gap:16px;margin-top:14px;max-width:860px}
+.reach .card{display:grid;gap:12px;line-height:1.7}
+.reach .card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.reach h2{margin:0}
+.reach h3{margin:0;font-size:15px}
+.reach .chip{min-height:0;padding:2px 10px;font-size:12px;font-style:normal;cursor:default;background:var(--surface-2)}.reach .chip.st-delivered{background:#2e7d4f24;color:#1c6b43;border-color:transparent}
+.big-step{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;padding-top:14px;border-top:1px solid var(--line)}.big-step>div>*+*{margin-top:8px}
+.big-step .num{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--paper);color:var(--ink);font-size:13px;line-height:1}
+.reach .good{display:flex;gap:8px;align-items:flex-start;color:#1c6b43;font-weight:700}.reach .ic{flex:none;width:18px;height:18px;margin-top:4px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.reach .btn .ic{margin-top:0}
+.reach .btn-main{background:var(--accent);color:var(--ink);border-color:var(--accent)}.reach .btn-danger{color:var(--danger);border-color:#b3261e66;background:transparent}
+.reach .btn-row{display:flex;flex-wrap:wrap;gap:8px}.reach .btn{white-space:normal}
+.reach .how{margin:0;padding-inline-start:20px;color:var(--muted);font-size:14px}
+.reach .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
+.reach .notice{padding:10px 14px;border-radius:12px;background:#f3c96a33;color:#6d4700}
+.tick{display:flex;align-items:center;gap:10px;margin-block:4px 10px;font-size:14px}.tick input{flex:none;width:18px;height:18px;min-height:0;accent-color:var(--accent)}
+.devices{list-style:none;margin:0;padding:0}.devices li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px;border-top:1px solid var(--line)}.devices li small{display:block;color:var(--muted);font-size:12px}.devices b{unicode-bidi:isolate}
+.alert-sample{display:flex;align-items:center;gap:12px;max-width:420px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--surface);box-shadow:0 14px 30px -22px #3a2a14b3}.alert-sample img{flex:none;border-radius:9px}.alert-sample b{display:block;font-size:14px}.alert-sample p{color:var(--muted);font-size:13px}
+.sign-card.offline{align-items:center;text-align:center;line-height:1.7}.sign-card.offline img{border-radius:16px}
+/* An installed app has no browser bars, so the panel keeps clear of a phone's own edges. */
+.bar{padding-top:env(safe-area-inset-top)}main.wrap{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+@media (max-width:640px){.reach .two{grid-template-columns:minmax(0,1fr)}}
