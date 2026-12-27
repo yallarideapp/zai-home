@@ -764,7 +764,9 @@ html[dir=rtl] .hero-tab-progress{transform-origin:right}
 
 /* ---------- photos are shown whole ----------
    A product's photo is the picture the shop posted, uncut: on the cards, on its own page, in the bag and in the banner (Jafar, 27 Dec 2026).
-   The photos are square, so their place is a square at every width, and the photo is never cut to fill it. The category tiles on the home page keep their own shape. */
+   The photos are square, so their place is a square at every width, and the photo is never cut to fill it. The category tiles on the home page hold the whole photo too. */
 .product-image,.offer-track .product-image{aspect-ratio:1}
 .detail-image{height:auto;aspect-ratio:1}
 .product-image.device-media>img,.detail-image.device-media>img,.bag-thumb.device-media>img,.hero-device>img{object-fit:contain}
+/* -- the home page: its shapes hold the whole photo -- */
+.category-picture.device-media>img{object-fit:contain;padding:0}
