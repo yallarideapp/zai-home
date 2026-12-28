@@ -2,7 +2,6 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7f2ea">
   <title>Zai Home | زاي هوم</title>
@@ -12,18 +11,27 @@
   <meta property="og:type" content="website">
   
   <link rel="icon" href="assets/brand/icon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=202612271725">
-  <script src="splash.js?v=202612271725"></script>
-  <script defer src="app.js?v=202612271725"></script>
+  <link rel="manifest" href="app.webmanifest">
+  <link rel="apple-touch-icon" href="assets/brand/app-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Zai Home">
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lalezar-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/brand/wordmark-dark.svg" as="image">
+  <link rel="stylesheet" href="styles.css?v=202612281616">
+  <script defer src="app.js?v=202612281616"></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-ar="انتقل إلى المحتوى" data-en="Skip to content">انتقل إلى المحتوى</a>
-  <!-- Opening screen: shown once per visit when the first page is home (splash.js adds html.zai-splashing). -->
-  <div id="zai-splash" aria-hidden="true"><div class="zai-splash-in"><div class="zai-splash-mark"><img class="zai-splash-script" src="assets/brand/wordmark-dark.png" alt=""><img class="zai-splash-home" src="assets/brand/wordmark-dark.png" alt=""></div><div class="zai-splash-line"><i></i></div><p class="zai-splash-word">HOMEWARE <b>·</b> IRBID</p></div></div>
+  <!-- Opening screen: shown once per visit when the first page is home (src/splash.js). Its script sits right here so it starts with the first paint. -->
+  <div id="zai-splash" aria-hidden="true"><div class="zai-splash-stage"></div><div class="zai-splash-label"><img src="assets/brand/wordmark-dark.svg" alt=""><i></i></div></div>
+  <script src="splash.js?v=202612281616"></script>
   <aside id="concept-notice" class="concept-notice" hidden><div class="container"><strong data-ar="نسخة تجريبية للعرض — ليست موقع زاي هوم الرسمي بعد، والطلبات فيها تجريبية." data-en="Concept preview — not Zai Home’s official website yet. Orders placed here are samples.">نسخة تجريبية للعرض — ليست موقع زاي هوم الرسمي بعد، والطلبات فيها تجريبية.</strong></div></aside>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="wordmark" href="#/" aria-label="Zai Home"><img class="wordmark-image" src="assets/brand/wordmark-dark.png" alt="" width="490" height="151"></a>
+      <a class="wordmark" href="#/" aria-label="Zai Home"><img class="wordmark-image" src="assets/brand/wordmark-dark.svg" alt="" width="1000" height="294"></a>
       <nav class="desktop-nav" aria-label="التنقل الرئيسي" data-ar-label="التنقل الرئيسي" data-en-label="Main navigation">
         <a href="#/" data-nav="home" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#/shop" data-nav="shop" data-ar="المنتجات" data-en="Products">المنتجات</a><a href="#/offers" data-nav="offers" data-offers-link hidden data-ar="العروض" data-en="Offers">العروض</a><a href="#/contact" data-nav="contact" data-ar="زورونا" data-en="Visit us">زورونا</a>
       </nav>
@@ -42,9 +50,10 @@
       </div>
     </div>
     <nav id="mobile-nav" class="mobile-nav container" aria-label="قائمة الهاتف" data-ar-label="قائمة الهاتف" data-en-label="Mobile navigation" hidden>
-      <a href="#/account" data-account-link>تسجيل الدخول</a><a href="#/" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#/shop" data-ar="كل المنتجات" data-en="All products">كل المنتجات</a><a href="#/offers" data-offers-link hidden data-ar="العروض" data-en="Offers">العروض</a><a href="#/saved" data-nav="saved" class="mobile-nav-saved"><span data-ar="المفضلة" data-en="Saved">المفضلة</span><span class="count-badge" data-saved-count hidden>0</span></a><a href="#/contact" data-ar="زورونا" data-en="Visit us">زورونا</a>
+      <a href="#/account" data-account-link>تسجيل الدخول</a><a href="#/" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#/shop" data-ar="كل المنتجات" data-en="All products">كل المنتجات</a><a href="#/offers" data-offers-link hidden data-ar="العروض" data-en="Offers">العروض</a><a href="#/saved" data-nav="saved" class="mobile-nav-saved"><span data-ar="المفضلة" data-en="Saved">المفضلة</span><span class="count-badge" data-saved-count hidden>0</span></a><a href="#/contact" data-ar="زورونا" data-en="Visit us">زورونا</a><button type="button" class="mobile-nav-install" data-install hidden><span data-ar="ثبّت التطبيق على هاتفك" data-en="Install the app on your phone">ثبّت التطبيق على هاتفك</span><svg class="icon" aria-hidden="true"><use href="#icon-install"/></svg></button>
     </nav>
   </header>
+  <aside id="offline-notice" class="offline-notice" role="status" hidden><div class="container"><strong></strong></div></aside>
   <aside id="preview-notice" class="preview-notice" hidden><div class="container"><strong data-ar="معاينة محلية — تعديلات هذا المتصفح فقط، وليست منشورة للزوار." data-en="Local preview — changes are saved in this browser only and are not published for visitors.">معاينة محلية — تعديلات هذا المتصفح فقط، وليست منشورة للزوار.</strong><a href="admin/index.html" data-ar="عدّل المعاينة" data-en="Edit preview">عدّل المعاينة</a><a href="index.html#/" data-ar="الموقع المنشور" data-en="Published site">الموقع المنشور</a></div></aside>
   <a class="admin-corner" href="admin/index.html" aria-label="لوحة التحكم" data-ar-label="لوحة التحكم" data-en-label="Admin panel"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span data-ar="لوحة التحكم" data-en="Admin panel">لوحة التحكم</span></a>
   <main id="main"><div class="boot" aria-hidden="true"></div></main>
@@ -52,19 +61,20 @@
   <div id="app-status" class="sr-only" role="status" aria-live="polite"></div>
   <div id="toast" class="toast" hidden></div>
   <footer class="site-footer"><div class="container"><div class="footer-grid">
-    <div><a class="wordmark" href="#/" aria-label="Zai Home"><img class="wordmark-image" src="assets/brand/wordmark-dark.png" alt="" width="490" height="151" loading="lazy"></a><p data-ar="أدوات منزلية · بياضات · مستلزمات حدائق" data-en="Homeware · Linens · Garden supplies">أدوات منزلية · بياضات · مستلزمات حدائق</p></div>
+    <div><a class="wordmark" href="#/" aria-label="Zai Home"><img class="wordmark-image" src="assets/brand/wordmark-dark.svg" alt="" width="1000" height="294" loading="lazy"></a><p data-ar="أدوات منزلية · بياضات · مستلزمات حدائق" data-en="Homeware · Linens · Garden supplies">أدوات منزلية · بياضات · مستلزمات حدائق</p></div>
     <nav aria-label="روابط المتجر" data-ar-label="روابط المتجر" data-en-label="Store links"><a href="#/shop" data-ar="كل المنتجات" data-en="All products">كل المنتجات</a><a href="#/offers" data-offers-link hidden data-ar="العروض" data-en="Offers">العروض</a><a href="#/saved" data-ar="المفضلة" data-en="Saved products">المفضلة</a><a href="#/contact" data-ar="زورونا" data-en="Visit us">زورونا</a><a href="#/privacy" data-ar="سياسة الخصوصية" data-en="Privacy Policy">سياسة الخصوصية</a><a href="#/terms" data-ar="الشروط والأحكام" data-en="Terms &amp; Conditions">الشروط والأحكام</a></nav>
     <div class="footer-contact" data-contact-block><p data-address></p><a href="tel:+962797512221" dir="ltr" data-phone-link data-phone-text>0797 512 221</a><div class="social-links"><a hidden target="_blank" rel="noopener noreferrer" data-wa-link ><span data-ar="واتساب" data-en="WhatsApp">واتساب</span><svg class="direction-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span data-instagram-slot hidden></span><a hidden target="_blank" rel="noopener noreferrer" data-maps-link ><span data-ar="الخريطة" data-en="Directions">الخريطة</span><svg class="direction-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
-  </div><div class="footer-bottom"><span dir="ltr" data-site-text="copyright">© 2026 Zai Home.</span><a href="admin/index.html" data-ar="لوحة التحكم" data-en="Admin panel">لوحة التحكم</a><button type="button" class="footer-consent" data-consent-open hidden data-ar="خيارات القياس" data-en="Measurement choices">خيارات القياس</button><span data-ar="إربد · الأردن" data-en="Irbid · Jordan">إربد · الأردن</span></div><p class="footer-legal" data-legal-notice></p></div></footer>
+  </div><div class="footer-bottom"><span dir="ltr" data-site-text="copyright">© 2026 Zai Home.</span><a href="admin/index.html" data-ar="لوحة التحكم" data-en="Admin panel">لوحة التحكم</a><button type="button" class="footer-install" data-install hidden data-ar="ثبّت التطبيق" data-en="Install the app">ثبّت التطبيق</button><button type="button" class="footer-consent" data-consent-open hidden data-ar="خيارات القياس" data-en="Measurement choices">خيارات القياس</button><span data-ar="إربد · الأردن" data-en="Irbid · Jordan">إربد · الأردن</span></div><p class="footer-legal" data-legal-notice></p></div></footer>
   <nav class="bottom-nav" aria-label="التنقل السريع" data-ar-label="التنقل السريع" data-en-label="Quick navigation">
     <a href="#/" data-nav="home"><svg class="icon" aria-hidden="true"><use href="#icon-home"/></svg><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a>
     <a href="#/shop" data-nav="shop"><svg class="icon" aria-hidden="true"><use href="#icon-grid"/></svg><span data-ar="المنتجات" data-en="Products">المنتجات</span></a>
+    <a href="#/offers" data-nav="offers"><svg class="icon" aria-hidden="true"><use href="#icon-tag"/></svg><span data-ar="العروض" data-en="Offers">العروض</span></a>
     <a href="#/saved" data-nav="saved"><svg class="icon" aria-hidden="true"><use href="#icon-heart"/></svg><span data-ar="المفضلة" data-en="Saved">المفضلة</span></a>
-    <a href="#/contact" data-nav="contact"><svg class="icon" aria-hidden="true"><use href="#icon-location"/></svg><span data-ar="زورونا" data-en="Visit us">زورونا</span></a>
     <a href="#/bag" data-nav="bag"><span class="bottom-icon"><svg class="icon" aria-hidden="true"><use href="#icon-bag"/></svg><span class="count-badge" data-bag-count hidden>0</span></span><span data-ar="السلة" data-en="Bag">السلة</span></a>
   </nav>
   <svg class="svg-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="icon-install" viewBox="0 0 24 24"><path d="M12 3v11M8 10.5l4 4 4-4M5 18v2.5h14V18"/></symbol>
     <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
     <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></symbol>

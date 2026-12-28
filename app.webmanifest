@@ -1,0 +1,23 @@
+{
+  "name": "Zai Home — زاي هوم",
+  "short_name": "Zai Home",
+  "description": "أدوات منزلية وبياضات وتحف من معرض زاي هوم في إربد.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#a34d28",
+  "theme_color": "#f7f2ea",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    { "src": "assets/brand/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/brand/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/brand/app-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "المنتجات", "url": "./#/shop", "icons": [{ "src": "assets/brand/app-192.png", "sizes": "192x192" }] },
+    { "name": "العروض", "url": "./#/offers", "icons": [{ "src": "assets/brand/app-192.png", "sizes": "192x192" }] },
+    { "name": "السلة", "url": "./#/bag", "icons": [{ "src": "assets/brand/app-192.png", "sizes": "192x192" }] }
+  ]
+}
