@@ -4,9 +4,9 @@
 // It keeps only what any visitor may see: the page, its files, product photos and, on the live
 // site, the published catalogue. Accounts, orders and the admin panel are never kept here.
 const MINE = 'zaihome-shop-';
-const KEEP = `${MINE}202612281616`;
+const KEEP = `${MINE}202612281628`;
 const PAGE = './';
-const CORE = [PAGE, 'app.js?v=202612281616', 'splash.js?v=202612281616', 'styles.css?v=202612281616', 'assets/brand/wordmark-dark.svg', 'assets/brand/icon.png',
+const CORE = [PAGE, 'app.js?v=202612281628', 'splash.js?v=202612281628', 'styles.css?v=202612281628', 'assets/brand/wordmark-dark.svg', 'assets/brand/icon.png',
   'assets/fonts/lalezar-arabic-400-normal.woff2', 'assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2', 'assets/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2', 'assets/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2',
   'assets/fonts/ibm-plex-sans-arabic-latin-400-normal.woff2', 'assets/fonts/ibm-plex-sans-arabic-latin-600-normal.woff2', 'assets/fonts/ibm-plex-sans-arabic-latin-700-normal.woff2'];
 const base = new URL('./', self.location).pathname;
