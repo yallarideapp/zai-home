@@ -817,6 +817,12 @@ html[dir=rtl] .button:before,html[dir=rtl] .card-button:before{transform:transla
 /* the editor's button keeps clear of the banner and its names */
 html.zai-banner-on .admin-corner,html.zai-banner-on .demo-corner{opacity:0;pointer-events:none;visibility:hidden}
 .admin-corner,.demo-corner{transition:opacity .2s}
+/* a preview copy has one floating way into the admin, and a plain one in the strip at the very top */
+html.is-demo .admin-corner{display:none}
+.concept-notice .container{display:flex;align-items:center;justify-content:center;gap:8px 18px}
+.concept-admin{position:relative;flex:none;display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:3px 12px;border-radius:8px;background:var(--cream);color:#3a1c0c;font-size:13px;font-weight:700;line-height:1.4;white-space:nowrap}
+.concept-admin[hidden]{display:none}.concept-admin:after{content:'';position:absolute;inset:-7px -6px}
+.concept-admin .icon{width:15px;height:15px}.concept-admin:hover{background:var(--straw-2)}
 /* the logo in its own proportions */
 .wordmark .wordmark-image{width:auto;height:42px;border-radius:0}.site-footer .wordmark .wordmark-image{height:50px}
 /* ---------- the shop as an app ---------- */
@@ -864,7 +870,7 @@ body:not([data-route=home]) .site-footer{margin-top:30px}
   .hero-words p{margin-top:5px;font-size:13.5px;line-height:1.65;max-width:none}
   .hero-buttons{margin-top:10px;gap:8px;flex-wrap:nowrap}.hero .button{flex:1;min-height:44px;padding:8px 12px;font-size:14px}
   .mat{flex:1;min-height:0}
-  .concept-notice{padding:6px 0;font-size:12px}.wordmark .wordmark-image{height:32px}
+  .concept-notice{padding:7px 0;font-size:12px;line-height:1.35}.concept-notice .container{justify-content:space-between;gap:12px}.concept-notice strong{text-align:start}.concept-admin{font-size:12.5px;padding-inline:10px}.wordmark .wordmark-image{height:32px}
   .mat:after{inset:0 0 auto;width:auto;height:9px;background:linear-gradient(#4b2c17,#8a5a37 45%,#4b2c17)}
   .mat-label{gap:10px;padding-inline:14px}.mat-label-name{font-size:13.5px;line-height:1.3}.mat-label-price{font-size:16px}
   .belt-tabs button{min-height:56px;gap:4px;padding-bottom:6px;font-size:12px}
@@ -900,3 +906,5 @@ body:not([data-route=home]) .site-footer{margin-top:30px}
   .strips{display:none}
   .signal i:nth-child(-n+2){opacity:.22}.signal i:nth-child(3){opacity:1}
 }
+@media(max-width:759px){html[lang=en] .concept-notice{font-size:11px}}
+@media(max-width:359px){.concept-notice{font-size:11px}.concept-notice .container{gap:8px}.concept-admin{font-size:12px;padding-inline:8px}}

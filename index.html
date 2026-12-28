@@ -20,15 +20,15 @@
   <link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/lalezar-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/brand/wordmark-dark.svg" as="image">
-  <link rel="stylesheet" href="styles.css?v=202612281635">
-  <script defer src="app.js?v=202612281635"></script>
+  <link rel="stylesheet" href="styles.css?v=202612281742">
+  <script defer src="app.js?v=202612281742"></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-ar="انتقل إلى المحتوى" data-en="Skip to content">انتقل إلى المحتوى</a>
   <!-- Opening screen: shown once per visit when the first page is home (src/splash.js). Its script sits right here so it starts with the first paint. -->
   <div id="zai-splash" aria-hidden="true"><div class="zai-splash-stage"></div><div class="zai-splash-label"><img src="assets/brand/wordmark-dark.svg" alt=""><i></i></div></div>
-  <script src="splash.js?v=202612281635"></script>
-  <aside id="concept-notice" class="concept-notice" hidden><div class="container"><strong data-ar="نسخة تجريبية للعرض — ليست موقع زاي هوم الرسمي بعد، والطلبات فيها تجريبية." data-en="Concept preview — not Zai Home’s official website yet. Orders placed here are samples.">نسخة تجريبية للعرض — ليست موقع زاي هوم الرسمي بعد، والطلبات فيها تجريبية.</strong></div></aside>
+  <script src="splash.js?v=202612281742"></script>
+  <aside id="concept-notice" class="concept-notice" hidden><div class="container"><strong data-ar="نسخة تجريبية للعرض — ليست موقع زاي هوم الرسمي بعد، والطلبات فيها تجريبية." data-en="Concept preview — not Zai Home’s official website yet. Orders placed here are samples.">نسخة تجريبية للعرض — ليست موقع زاي هوم الرسمي بعد، والطلبات فيها تجريبية.</strong><a class="concept-admin" href="admin/index.html" data-demo-admin hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span data-ar="لوحة التحكم" data-en="Admin panel">لوحة التحكم</span></a></div></aside>
   <header class="site-header">
     <div class="container header-inner">
       <a class="wordmark" href="#/" aria-label="Zai Home"><img class="wordmark-image" src="assets/brand/wordmark-dark.svg" alt="" width="1000" height="294"></a>
@@ -50,7 +50,7 @@
       </div>
     </div>
     <nav id="mobile-nav" class="mobile-nav container" aria-label="قائمة الهاتف" data-ar-label="قائمة الهاتف" data-en-label="Mobile navigation" hidden>
-      <a href="#/account" data-account-link>تسجيل الدخول</a><a href="#/" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#/shop" data-ar="كل المنتجات" data-en="All products">كل المنتجات</a><a href="#/offers" data-offers-link hidden data-ar="العروض" data-en="Offers">العروض</a><a href="#/saved" data-nav="saved" class="mobile-nav-saved"><span data-ar="المفضلة" data-en="Saved">المفضلة</span><span class="count-badge" data-saved-count hidden>0</span></a><a href="#/contact" data-ar="زورونا" data-en="Visit us">زورونا</a><button type="button" class="mobile-nav-install" data-install hidden><span data-ar="ثبّت التطبيق على هاتفك" data-en="Install the app on your phone">ثبّت التطبيق على هاتفك</span><svg class="icon" aria-hidden="true"><use href="#icon-install"/></svg></button>
+      <a href="#/account" data-account-link>تسجيل الدخول</a><a href="#/" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#/shop" data-ar="كل المنتجات" data-en="All products">كل المنتجات</a><a href="#/offers" data-offers-link hidden data-ar="العروض" data-en="Offers">العروض</a><a href="#/saved" data-nav="saved" class="mobile-nav-saved"><span data-ar="المفضلة" data-en="Saved">المفضلة</span><span class="count-badge" data-saved-count hidden>0</span></a><a href="#/contact" data-ar="زورونا" data-en="Visit us">زورونا</a><a href="admin/index.html" data-demo-admin hidden data-ar="لوحة التحكم" data-en="Admin panel">لوحة التحكم</a><button type="button" class="mobile-nav-install" data-install hidden><span data-ar="ثبّت التطبيق على هاتفك" data-en="Install the app on your phone">ثبّت التطبيق على هاتفك</span><svg class="icon" aria-hidden="true"><use href="#icon-install"/></svg></button>
     </nav>
   </header>
   <aside id="offline-notice" class="offline-notice" role="status" hidden><div class="container"><strong></strong></div></aside>
